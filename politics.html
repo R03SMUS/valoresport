@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VES — POLITICAL MANIFESTO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link href="index.css" rel="stylesheet"/>
+  <style>
+    .policy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .policy-card {
+      background: var(--grey);
+      padding: 2.5rem;
+      border-left: 4px solid var(--red);
+      position: relative;
+      overflow: hidden;
+    }
+    .policy-card::after {
+      content: 'VOTE VES';
+      position: absolute;
+      bottom: -10px;
+      right: -10px;
+      font-family: 'Bebas Neue';
+      font-size: 4rem;
+      color: rgba(232, 0, 29, 0.05);
+      transform: rotate(-10deg);
+    }
+    .policy-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      color: #fff;
+      margin-bottom: 1rem;
+      letter-spacing: 0.05em;
+    }
+    .policy-desc {
+      font-size: 0.9rem;
+      color: var(--dim);
+      line-height: 1.6;
+    }
+    .politics-hero {
+        padding: 8rem 2rem 4rem;
+        text-align: center;
+        background: radial-gradient(ellipse at 50% 100%, #1a0005 0%, #050505 65%);
+        border-bottom: 1px solid rgba(232,0,29,0.1);
+    }
+    .back-link {
+      font-family: 'Bebas Neue', sans-serif; font-size: 1.1rem; letter-spacing: 0.25em;
+      color: var(--red); text-decoration: none; border: 1px solid rgba(232,0,29,0.3);
+      padding: 0.7rem 2rem; transition: background 0.2s, color 0.2s;
+    }
+    .back-link:hover { background: var(--red); color: #fff; }
+
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand"><img src="logo2.png" style="height: 36px" /></div>
+  <a href="index.html" class="nav-back" style="text-decoration:none; color:var(--dim); font-size:0.7rem; letter-spacing:0.2em;">← EXIT TO REALITY</a>
+</nav>
+
+<div class="politics-hero">
+  <p class="tag">▸ CABINET OF CHAOS — ELECTION 2026</p>
+  <div class="logo">
+    <span>VES</span>
+    <span>POLITICS</span>
+  </div>
+  <p class="tagline">The only party that won't FF at 15.</p>
+</div>
+
+<div class="page" style="max-width: 1100px; margin: 0 auto; padding: 4rem 2rem;">
+  <p class="section-label">// platform_priorities.exe</p>
+  <h2 class="section-title">OUR DEMANDS</h2>
+
+  <div class="policy-grid">
+    <!-- Policy 1: Yone Nerf -->
+    <div class="policy-card">
+      <h3 class="policy-title">NERF YONE</h3>
+      <p class="policy-desc">
+        We officially declare Yone's existence a violation of international law. 
+        Our administration mandates a 50% reduction in movement speed while 
+        shielded and a permanent ban on anyone hitting a 0/10 power spike.
+      </p>
+    </div>
+
+    <!-- Policy 2: Client Fix -->
+    <div class="policy-card">
+      <h3 class="policy-title">FIX THE CLIENT</h3>
+      <p class="policy-desc">
+        The League client is currently held together by duct tape and prayers. 
+        Our first 100 days in office will be dedicated to ensuring you can 
+        actually change your runes without the app undergoing a kinetic meltdown.
+      </p>
+    </div>
+
+    <!-- Policy 3: Free Faxe Kondi -->
+    <div class="policy-card">
+      <h3 class="policy-title">FREE FAXE KONDI</h3>
+      <p class="policy-desc">
+        Hydration is a human right. Under VES rule, every citizen will receive 
+        a complimentary cold Faxe Kondi. It is the fuel of champions and the 
+        only thing keeping our mental state from hitting "Critical."
+      </p>
+    </div>
+  </div>
+
+  <div class="back-cta" style="margin-top: 6rem; text-align: center;">
+    <p class="manifesto-text" style="font-size: 1.5rem; margin-bottom: 2rem;">
+        VOTE <span style="color:var(--red)">VES</span> OR PREPARE TO BE <span class="gold">REPORTED.</span>
+    </p>
+    <a href="index.html" class="back-link">← RETURN TO BASE</a>
+  </div>
+</div>
+
+<footer>
+    <p>© 2026 <strong>VALOR ESPORT</strong> — THE ONLY LOGICAL CHOICE</p>
+</footer>
+
+</body>
+</html>
